@@ -4,8 +4,10 @@
 
 - **21 pages** covering all DMS administration needs
 - **14 languages** with auto-detection
+- **Multi-arch** — amd64 + arm64 (Raspberry Pi, Apple Silicon, AWS Graviton)
 - **DMS v16 + v17** fully supported (v14/v15 partial)
 - **Secure by design** — JWT auth, 2FA/TOTP, CSRF protection, rate limiting
+- **MIT License**
 
 ## Quick Links
 
@@ -39,11 +41,11 @@
 
 | Component | Technology |
 |-----------|-----------|
-| Frontend | React 18 + TypeScript + Vite |
+| Frontend | React 18 + TypeScript + Vite (Node 24) |
 | Backend | Python + FastAPI + SQLAlchemy |
 | Database | SQLite (default) or PostgreSQL |
 | Auth | JWT + HttpOnly cookies + TOTP 2FA |
-| Container | Docker with multi-stage build |
+| Container | Docker multi-stage build · amd64 + arm64 |
 | i18n | 14 languages with type-safe translations |
 
 ## Credits
