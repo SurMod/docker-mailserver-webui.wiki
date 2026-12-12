@@ -2,7 +2,7 @@
 
 DMS WebUI provides **21 pages** covering all aspects of docker-mailserver administration.
 
-> **Screenshots:** Add screenshots to the `images/` folder in this wiki repo and reference them as `![Page Name](images/page-name.png)`.
+All pages shown with real screenshots from v1.0.21.
 
 ---
 
@@ -14,7 +14,7 @@ The main overview page with:
 - Quick restart buttons for each service
 - DMS version display
 
-<!-- ![Dashboard](images/dashboard.png) -->
+![Dashboard](images/02-dashboard.png)
 
 ## Accounts
 
@@ -27,7 +27,7 @@ Full email account management:
 - Live search filter and column sorting
 - Bulk operations
 
-<!-- ![Accounts](images/accounts.png) -->
+![Accounts](images/03-accounts.png)
 
 ## Domains
 
@@ -37,7 +37,7 @@ Manage mail domains:
 - Add and remove domains
 - Domain descriptions and notes
 
-<!-- ![Domains](images/domains.png) -->
+![Domains](images/04-domains.png)
 
 ## Aliases
 
@@ -47,7 +47,7 @@ Email alias management:
 - Filter by domain using tabs
 - Support for regex aliases
 
-<!-- ![Aliases](images/aliases.png) -->
+![Aliases](images/05-aliases.png)
 
 ## DKIM
 
@@ -58,7 +58,7 @@ DomainKeys Identified Mail management:
 - Delete and regenerate keys
 - Automatic detection of DKIM path based on DMS version
 
-<!-- ![DKIM](images/dkim.png) -->
+![DKIM Keys](images/06-dkim-keys.png)
 
 ## DNS Wizard
 
@@ -70,7 +70,7 @@ Auto-generated DNS records for each domain:
 - **DKIM** record (from generated keys)
 - Copy-ready format for DNS providers
 
-<!-- ![DNS Wizard](images/dns-wizard.png) -->
+![DNS Wizard](images/07-dns-wizard.png)
 
 ## Mail Profiles
 
@@ -80,7 +80,7 @@ Client configuration helper:
 - Apple iOS/macOS `.mobileconfig` profile download
 - Per-domain configuration
 
-<!-- ![Mail Profiles](images/mail-profiles.png) -->
+![Mail Profiles](images/08-mail-profiles.png)
 
 ## Observability
 
@@ -91,7 +91,7 @@ System monitoring dashboard:
 - Rspamd statistics (scanned, spam, ham, greylist)
 - Supervisor process list with status
 
-<!-- ![Observability](images/observability.png) -->
+![Observability](images/09-observability.png)
 
 ## Fail2Ban
 
@@ -103,7 +103,7 @@ Intrusion prevention management:
 - Unban all IPs at once
 - Ban log viewer
 
-<!-- ![Fail2Ban](images/fail2ban.png) -->
+![Fail2Ban](images/10-fail2ban.png)
 
 ## Relay Hosts
 
@@ -112,7 +112,7 @@ Outbound relay configuration:
 - Configure relay authentication
 - Domain-specific relay rules
 
-<!-- ![Relay Hosts](images/relay-hosts.png) -->
+![Relay Hosts](images/11-relay-hosts.png)
 
 ## Restrictions
 
@@ -120,7 +120,7 @@ Email flow restrictions:
 - Configure send and receive restrictions per account
 - Exclude addresses from restrictions
 
-<!-- ![Restrictions](images/restrictions.png) -->
+![Restrictions](images/12-restrictions.png)
 
 ## Rspamd UI
 
@@ -132,7 +132,6 @@ Full Rspamd management with 4 tabs:
 
 All accessed via secure API proxy (never exposed directly).
 
-<!-- ![Rspamd UI](images/rspamd-ui.png) -->
 
 ## Mail Stats
 
@@ -140,7 +139,6 @@ Aggregated email traffic statistics:
 - Sent/received/bounced/rejected counts
 - Statistics parsed from mail logs
 
-<!-- ![Mail Stats](images/mail-stats.png) -->
 
 ## Mail Queue
 
@@ -151,7 +149,6 @@ Postfix mail queue management:
 - Hold and release messages
 - Delete all queued messages
 
-<!-- ![Mail Queue](images/mail-queue.png) -->
 
 ## IMAPSync
 
@@ -163,7 +160,7 @@ IMAP migration tool:
 - Edit and delete jobs
 - Scheduler for automated syncs
 
-<!-- ![IMAPSync](images/imapsync.png) -->
+![IMAPSync](images/13-imapsync.png)
 
 ## Backup
 
@@ -172,7 +169,7 @@ Configuration backup and restore:
 - Restore from backup file
 - Covers accounts, aliases, DKIM keys, and settings
 
-<!-- ![Backup](images/backup.png) -->
+![Backup](images/14-backup.png)
 
 ## Logs
 
@@ -196,7 +193,7 @@ Features:
 - Live client-side filter
 - Configurable number of lines
 
-<!-- ![Logs](images/logs.png) -->
+![Logs](images/15-logs.png)
 
 ## Settings
 
@@ -205,7 +202,7 @@ Application configuration with 3 tabs:
 - **Email** — Dovecot Master Users management (add/remove)
 - **Password** — Change admin password, 2FA/TOTP setup and management
 
-<!-- ![Settings](images/settings.png) -->
+![Settings](images/16-settings.png)
 
 ## Login
 
@@ -216,7 +213,7 @@ Secure authentication:
 - Language selector on login page
 - CSRF token protection
 
-<!-- ![Login](images/login.png) -->
+![Login](images/01-login.png)
 
 ## DNS Blacklist
 
@@ -225,7 +222,6 @@ Domain reputation checking:
 - Multiple blacklist providers
 - Quick status overview
 
-<!-- ![DNS Blacklist](images/dns-blacklist.png) -->
 
 ## Auto-Reply
 
@@ -234,7 +230,6 @@ Vacation and auto-reply management:
 - Set start/end dates
 - Custom reply subject and body
 
-<!-- ![Auto-Reply](images/auto-reply.png) -->
 
 ## Rate Limiting
 
@@ -242,4 +237,3 @@ Email rate limiting configuration:
 - Configure sending rate limits per account
 - Prevent abuse and spam from compromised accounts
 
-<!-- ![Rate Limiting](images/rate-limiting.png) -->
