@@ -1,8 +1,6 @@
 # Pages & Features
 
-DMS WebUI provides **21 pages** covering all aspects of docker-mailserver administration.
-
-All pages shown with real screenshots from v1.0.21.
+DMS WebUI provides **23 pages** covering all aspects of docker-mailserver administration.
 
 ---
 
@@ -71,6 +69,35 @@ Auto-generated DNS records for each domain:
 - Copy-ready format for DNS providers
 
 ![DNS Wizard](images/07-dns-wizard.png)
+
+## MTA-STS
+
+MTA-STS (Mail Transfer Agent Strict Transport Security) wizard:
+- Generate MTA-STS policy for enforcing TLS on incoming mail
+- DNS TXT record generator for `_mta-sts.domain`
+- Policy file content generator (`/.well-known/mta-sts.txt`)
+- TLS-RPT reporting record generator (`_smtp._tls.domain`)
+- DMS environment variable for outbound MTA-STS (`ENABLE_MTA_STS=1`)
+- Docker Compose snippet for a minimal nginx:alpine container to serve the policy
+- Mode selector: testing, enforce, none
+- Max age configuration (1 week, 1 month, 1 year)
+- Copy buttons on all generated content
+- Step-by-step setup checklist
+- Domain auto-load from DMS
+
+## Autodiscover
+
+Email client auto-configuration wizard:
+- Generate configuration for automatic email client setup
+- Supported clients: Thunderbird (autoconfig), Outlook (autodiscover), Apple Mail, iOS Mail
+- DNS record generator (A, SRV, TXT records for autoconfig/autodiscover subdomains)
+- Docker Compose service config for `monogramm/autodiscover-email-settings`
+- Nginx reverse proxy configuration
+- Configurable IMAP/SMTP host and port
+- Company name for Outlook profiles
+- Copy buttons on all generated content
+- Step-by-step setup checklist
+- Domain auto-load from DMS
 
 ## Mail Profiles
 

@@ -2,7 +2,7 @@
 
 **DMS WebUI** is a modern, full-featured admin panel for [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver). It provides a clean web interface to manage every aspect of your mail server — accounts, aliases, DKIM, Fail2Ban, Rspamd, logs, backups, and more.
 
-- **21 pages** covering all DMS administration needs
+- **23 pages** covering all DMS administration needs
 - **14 languages** with auto-detection
 - **Multi-arch** — amd64 + arm64 (Raspberry Pi, Apple Silicon, AWS Graviton)
 - **DMS v16 + v17** fully supported (v14/v15 partial)
@@ -14,7 +14,7 @@
 | Page | Description |
 |------|-------------|
 | [Installation](Installation) | Get up and running in minutes |
-| [Pages & Features](Pages-and-Features) | All 21 pages documented |
+| [Pages & Features](Pages-and-Features) | All 23 pages documented |
 | [API Reference](API-Reference) | Complete REST API documentation |
 | [Production Deployment](Production-Deployment) | Security hardening & reverse proxy setup |
 | [Troubleshooting](Troubleshooting) | Common issues and solutions |
